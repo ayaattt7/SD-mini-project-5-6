@@ -1,6 +1,8 @@
 # Campus Workspace (CSE-2340 MP5-MP6)
 A React app where verified ac.bd users keep private notes.
 
+**Live Demo:** https://sd-mini-project-5-6.vercel.app
+
 ## Features
 Routing with protected pages, email verification, note add/view/edit/delete, responsive UI.
 
